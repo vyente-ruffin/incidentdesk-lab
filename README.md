@@ -13,6 +13,7 @@ pytest
 ```
 
 The rules the code follows are in `docs/`; how we work is in `CONTRIBUTING.md`.
+Run `incidentdesk --version` to print the installed version.
 
 ## For learners
 
